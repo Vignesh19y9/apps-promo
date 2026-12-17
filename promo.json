@@ -27,6 +27,13 @@
         "promotedAppId": "6821496255",
         "title": "Try our app 🎉",
         "message": "Ready to Plan 2027? 📆"
+      },
+        {
+        "id": "OneHabit-OneBloc",
+        "targetAppId": "6745330068",
+        "promotedAppId": "6821496255",
+        "title": "Try our app 🎉",
+        "message": "Ready to Plan 2027? 📆"
       }
     ]
 }
